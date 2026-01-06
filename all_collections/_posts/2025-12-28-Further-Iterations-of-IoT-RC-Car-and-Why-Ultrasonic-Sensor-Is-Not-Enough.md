@@ -2,7 +2,7 @@
 
 This project is a continuation of the second-generation IoT RC car — a vision-based, autonomous platform capable of real-time person detection and following using onboard AI inference.
 
-In [the previous iteration, the RC car successfully combined a Raspberry Pi Zero 2 W, Google Coral USB Accelerator, and ESP32Cam](https://wjan.github.io/posts/IoT-RC-Car-with-Raspberry-Pi-and-Google-Coral-for-On-Device-AI/)to achieve near real-time object detection at ~25 FPS, all powered by a single small Li-ion cell. The system demonstrated reliable person-following behavior using a simple but effective state machine, proving that meaningful autonomy is possible even on highly constrained hardware.
+In [the previous iteration, the RC car successfully combined a Raspberry Pi Zero 2 W, Google Coral USB Accelerator, and ESP32Cam](https://wjan.github.io/posts/IoT-RC-Car-with-Raspberry-Pi-and-Google-Coral-for-On-Device-AI/) to achieve near real-time object detection at ~25 FPS, all powered by a single small Li-ion cell. The system demonstrated reliable person-following behavior using a simple but effective state machine, proving that meaningful autonomy is possible even on highly constrained hardware.
 
 However, once the novelty of “it works” wore off, several practical limitations became apparent — especially around reliability, responsiveness, physical organization, and edge-case behavior when operating close to a person.
 
