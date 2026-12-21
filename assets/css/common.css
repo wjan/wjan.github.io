@@ -2,11 +2,16 @@
   --gray-1: #3f3f3f;
   --gray-2: #32353a;
   --gray-3: #25282c;
-  --gray-4: #151618;
+  --gray-4: #1b1d20;
   --gray-5: #151618;
   --gray-6: #111111;
   --white-1: #eeeeee;
   --white-2: #a9abb3;
+
+  /* accent token — matches blog.css / post.css */
+  --accent: #4ee6b0;
+  --line: rgba(255, 255, 255, 0.06);
+  --line-strong: rgba(255, 255, 255, 0.1);
 }
 #category-modal-bg {
   position: fixed;
@@ -29,6 +34,7 @@
   max-width: 70%;
   max-height: 60vh;
   border-radius: 1rem;
+  border: 1px solid var(--line-strong);
   padding: 1rem;
   margin: auto;
   background: var(--gray-3);
@@ -66,6 +72,25 @@
 }
 .modal-article:hover {
   background: var(--gray-4);
+  color: var(--accent);
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: var(--white-2);
+  opacity: 0.7;
+}
+
+/* respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
+  }
 }
 
 hr {

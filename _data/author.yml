@@ -7,16 +7,12 @@ description: "
   <p>
     Some writing might be LLM assisted but all the work is real.
   </p>
-  <br/>
   <p>
     You should follow me on <a href='https://github.com/wjan' target='_blank'>Github</a>
-  </P>
+  </p>
 "
-email: todo2
 contact:
   - title: linkedin
     url: https://www.linkedin.com/in/wjaniszewski/
   - title: github
     url: https://github.com/wjan
-  - title: email
-    url: mailto:todo

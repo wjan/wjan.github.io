@@ -4,11 +4,19 @@
   --gray-1: #3f3f3f;
   --gray-2: #32353a;
   --gray-3: #25282c;
-  --gray-4: #151618;
+  --gray-4: #1b1d20;
   --gray-5: #151618;
   --gray-6: #111111;
   --white-1: #eeeeee;
   --white-2: #a9abb3;
+
+  /* accent token — replaces raw `cyan`; try #e6b44e for a warm terminal feel */
+  --accent: #4ee6b0;
+  --accent-dim: rgba(78, 230, 176, 0.12);
+
+  /* subtle borders / surfaces */
+  --line: rgba(255, 255, 255, 0.06);
+  --line-strong: rgba(255, 255, 255, 0.1);
 }
 * {
   font-family: inherit;
@@ -25,14 +33,39 @@
 html,
 body {
   color: var(--white-2);
-  background-color: var(--gray-6);
+  background-color: var(--gray-5);
   font-family: "JetBrains Mono", monospace;
   line-height: 2rem;
-  background-color: var(--gray-5);
+}
+
+/* terminal flourishes */
+::selection {
+  background: var(--accent);
+  color: #111;
+}
+html {
+  scrollbar-color: var(--gray-3) var(--gray-5);
+  scrollbar-width: thin;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--gray-5);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gray-3);
+  border-radius: 8px;
 }
 .content a {
-  color: cyan;
-  border-bottom: 1px solid cyan;
+  color: var(--accent);
+  border-bottom: 1px solid var(--accent);
+  transition: background-color 0.15s ease-in-out, border-color 0.15s;
+}
+.content a:hover {
+  background: var(--accent-dim);
+  border-bottom-color: transparent;
 }
 header {
   padding: 2rem 0 4rem 0;
@@ -52,12 +85,15 @@ main {
 }
 
 .article-header {
-  margin-bottom: 4rem;
+  margin-bottom: 3rem;
 }
 .article-title {
-  font-size: 2.4rem;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--white-1);
   margin-bottom: 0.6rem;
-  line-height: 140%;
+  line-height: 130%;
 }
 
 .article .date {
@@ -73,13 +109,18 @@ main {
 .categories .category {
   margin: 0 0.5rem 0 0;
   display: block;
-  color: var(--gray-4);
-  background: var(--white-2);
-  border-radius: 6px;
-  font-size: 0.7rem;
-  padding: 0 0.8rem;
-  line-height: 1.3rem;
+  color: var(--white-2);
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  padding: 0 0.7rem;
+  line-height: 1.5rem;
   cursor: pointer;
+}
+.categories .category:hover {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 /* markdown content */
@@ -173,12 +214,13 @@ main {
 
 .content pre {
   background: var(--gray-3) !important;
+  border: 1px solid var(--line);
+  border-radius: 8px;
   padding: 1rem 2rem;
   margin-bottom: 1.75rem;
 }
 
 .content code {
-  //padding: 3px 5px;
   color: var(--white-2);
   white-space: pre;
   background-color: var(--gray-3);
@@ -215,9 +257,18 @@ main {
   border: 2px solid white;
 }
 
+footer {
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: var(--white-2);
+  opacity: 0.7;
+}
+
 @media screen and (min-width: 750px) {
   main {
-    max-width: 70%;
+    max-width: 46rem; /* comfortable reading measure */
   }
 }
 
@@ -227,5 +278,14 @@ main {
   }
   main {
     max-width: 100%;
+  }
+}
+
+/* respect reduced-motion preference */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    transform: none !important;
   }
 }
