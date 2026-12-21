@@ -2,21 +2,34 @@
 <html lang="en">
   {% include head.html %}
   <body>
-    <main>
-      {% include header.html %} {% include bio.html %}
+    <main id="top">
+      {% include header.html %} {% include bio.html %} {% include nav.html %}
+      {% assign tags = site.tags | uniq %}
+      {% if tags.size > 0 %}
+      <section class="tagcloud" id="tags">
+        <h2>// tags</h2>
+        {% for t in tags %}
+        <a href="#">{{t}}<span class="count"> ({{site.posts | where: "tags", t | size}})</span></a>
+        {% endfor %}
+      </section>
+      {% endif %}
       <section class="articles">
         {% for post in site.posts %}
         <article class="article">
           <h2 class="article-title">
             <a href="{{site.baseurl}}{{post.url}}"> {{post.title}} </a>
           </h2>
+          {% if post.excerpt %}
+          <p class="excerpt">{{post.excerpt | strip_html | truncate: 160}}</p>
+          {% endif %}
           <small class="date">{{post.date | date_to_string}}</small>
           <div class="categories">
             {% for c in post.categories %}
             <a href="#!" data-base-url="{{site.baseurl}}" class="category"
               >{{c}}</a
             >
-            {% endfor %}
+            {% endfor %} {% assign words = post.content | strip_html | number_of_words %}
+            {% if words > 0 %}<small class="readtime">{{words | divided_by: 200 | at_least: 1 }} min read</small>{% endif %}
           </div>
         </article>
         {%endfor%}

@@ -1,0 +1,12 @@
+<nav class="topnav">
+  <a href="{{site.baseurl}}/">posts</a>
+  {% if site.posts.size > 0 %}<a href="{{site.baseurl}}/#tags">tags</a>{% endif %}
+  <span class="spacer"></span>
+  <button
+    class="theme-toggle"
+    id="theme-toggle"
+    aria-label="Toggle light / dark mode"
+  >
+    light mode
+  </button>
+</nav>

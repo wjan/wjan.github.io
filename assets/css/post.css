@@ -157,13 +157,26 @@ main {
 .content h5,
 .content h6 {
   margin: 1.75rem 0;
+  color: var(--white-1);
+}
+/* terminal-flavored heading markers */
+.content h2::before {
+  content: "## ";
+  color: var(--accent);
+  opacity: 0.6;
+}
+.content h3::before {
+  content: "### ";
+  color: var(--accent);
+  opacity: 0.45;
 }
 .content blockquote {
-  padding-left: 1.42188rem;
+  padding: 0.2rem 0 0.2rem 1.2rem;
   margin-bottom: 1.75rem;
   font-style: italic;
-  font-weight: 100;
-  border-left: 0.3rem solid var(--white-2);
+  border-left: 3px solid var(--accent);
+  color: var(--white-2);
+  opacity: 0.9;
 }
 .content strong {
   font-weight: bold;
@@ -213,11 +226,22 @@ main {
 }
 
 .content pre {
-  background: var(--gray-3) !important;
+  background: var(--gray-4) !important;
   border: 1px solid var(--line);
   border-radius: 8px;
-  padding: 1rem 2rem;
+  padding: 1rem 1.4rem;
   margin-bottom: 1.75rem;
+}
+/* code block chrome: language label rendered from class attribute */
+.content pre[class*="language-"]::before {
+  content: attr(class);
+  display: block;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--white-2);
+  opacity: 0.5;
+  margin-bottom: 0.6rem;
 }
 
 .content code {

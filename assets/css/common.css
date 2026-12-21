@@ -84,6 +84,69 @@ footer {
   opacity: 0.7;
 }
 
+/* ---------- nav row (all pages) ---------- */
+nav.topnav {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  padding: 0.8rem 0 1.4rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.85rem;
+}
+nav.topnav a {
+  color: var(--white-2);
+}
+nav.topnav a::before {
+  content: "./";
+  color: var(--accent);
+  opacity: 0.7;
+}
+nav.topnav a:hover {
+  color: var(--accent);
+}
+nav.topnav .spacer {
+  flex: 1;
+}
+.theme-toggle {
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--white-2);
+  font-family: inherit;
+  font-size: 0.75rem;
+  line-height: 1;
+  padding: 0.45rem 0.8rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* ---------- light mode (theme.js toggles .light on <html>) ---------- */
+html.light {
+  --gray-3: #ffffff;
+  --gray-4: #f2f3f5;
+  --gray-5: #fafafa;
+  --white-1: #1a1c1e;
+  --white-2: #4a4d52;
+  --accent: #0d9668;
+  --accent-dim: rgba(13, 150, 104, 0.1);
+  --line: rgba(0, 0, 0, 0.08);
+  --line-strong: rgba(0, 0, 0, 0.14);
+}
+html.light ::selection {
+  color: #fafafa;
+}
+
+/* ---------- keyboard focus ---------- */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
 /* respect reduced-motion preference */
 @media (prefers-reduced-motion: reduce) {
   * {
