@@ -1,4 +1,6 @@
+---
 excerpt: "Giving an RC car a brain and eyes: Raspberry Pi Zero 2 W plus Google Coral enable real-time, on-device person detection at ~25 FPS — fully autonomous, no laptop required."
+---
 
 # Motivation
 

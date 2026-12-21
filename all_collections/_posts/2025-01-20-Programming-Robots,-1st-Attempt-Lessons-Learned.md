@@ -1,4 +1,6 @@
+---
 excerpt: "My first step into robotics: building an ESP32Cam Wi-Fi RC car as a proof-of-concept platform, and what I learned about firmware limits, APIs, and tinkering."
+---
 
 **Motivation**
 

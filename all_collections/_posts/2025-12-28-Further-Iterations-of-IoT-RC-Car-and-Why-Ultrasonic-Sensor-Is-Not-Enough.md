@@ -1,4 +1,6 @@
+---
 excerpt: "Incremental but impactful improvements to a vision-based RC car platform — and why an ultrasonic sensor turned out not to be enough for reliable close-range behavior."
+---
 
 ## Introduction
 

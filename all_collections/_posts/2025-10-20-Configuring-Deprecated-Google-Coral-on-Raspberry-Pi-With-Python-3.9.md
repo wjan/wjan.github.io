@@ -1,4 +1,6 @@
+---
 excerpt: "How to get a deprecated Google Coral USB Accelerator working on Raspberry Pi with Python 3.9 by pinning an archival OS image instead of fighting dependency mismatches."
+---
 
 This tutorial demonstrates how to use a Google Coral USB Accelerator alongside a Raspberry Pi Zero 2W equipped with a Raspberry Pi Camera to perform edge-based image classification inference.
 

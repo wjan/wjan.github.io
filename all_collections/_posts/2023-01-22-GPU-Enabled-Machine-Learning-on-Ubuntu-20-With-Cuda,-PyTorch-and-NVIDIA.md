@@ -1,4 +1,6 @@
+---
 excerpt: "A step-by-step guide to installing PyTorch with full NVIDIA CUDA GPU support on Ubuntu 20.04 — driver, toolkit, and dependency versions that actually work together."
+---
 
 In this article you'll learn how to install PyTorch on Ubuntu 20 with NVIDIA GPU support using CUDA.
 
