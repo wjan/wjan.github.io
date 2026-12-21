@@ -292,7 +292,7 @@ footer {
 
 @media screen and (min-width: 750px) {
   main {
-    max-width: 46rem; /* comfortable reading measure */
+    max-width: 80%; /* content fills 80% of the screen width */
   }
 }
 
@@ -301,7 +301,7 @@ footer {
     padding: 1.5rem;
   }
   main {
-    max-width: 100%;
+    max-width: 95%; /* small screens / mobile */
   }
 }
 

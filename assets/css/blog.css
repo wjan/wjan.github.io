@@ -243,7 +243,7 @@ main {
     font-size: 2.6rem;
   }
   main {
-    max-width: 46rem; /* comfortable reading measure */
+    max-width: 80%; /* content fills 80% of the screen width */
   }
 }
 
@@ -255,7 +255,7 @@ main {
     font-size: 3rem;
   }
   main {
-    max-width: 100%;
+    max-width: 95%; /* small screens / mobile */
   }
 }
 
