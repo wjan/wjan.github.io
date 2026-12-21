@@ -1,3 +1,5 @@
+excerpt: "Recreating a mini Tesla-style visualization by combining YOLOv5 object detection with MiDaS monocular depth estimation to build a 2D spatial map of objects from a single camera feed."
+
 In this article I'll walk you through my first experiment related to environment object mapping using object detection and mono depth ML algorithms. Inspired with Tesla autopilot and Full Self Driving suites surroundings real time 3D visualization I'll try to recreate similar. 
 
 To simplify the process I'll work with a camera that is placed in my living room.

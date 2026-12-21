@@ -1,3 +1,5 @@
+excerpt: "How to get a deprecated Google Coral USB Accelerator working on Raspberry Pi with Python 3.9 by pinning an archival OS image instead of fighting dependency mismatches."
+
 This tutorial demonstrates how to use a Google Coral USB Accelerator alongside a Raspberry Pi Zero 2W equipped with a Raspberry Pi Camera to perform edge-based image classification inference.
 
 Due to the [Google Coral device dropping support for the latest development environments](https://github.com/blakeblackshear/frigate/issues/10056) and the newest Raspbian OS images lacking support for Python 3.9 (the latest version compatible with Coral), setting up the device on modern systems can be difficult.

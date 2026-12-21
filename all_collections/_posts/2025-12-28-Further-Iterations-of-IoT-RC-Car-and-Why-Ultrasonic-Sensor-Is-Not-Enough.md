@@ -1,3 +1,5 @@
+excerpt: "Incremental but impactful improvements to a vision-based RC car platform — and why an ultrasonic sensor turned out not to be enough for reliable close-range behavior."
+
 ## Introduction
 
 This project is a continuation of the second-generation IoT RC car — a vision-based, autonomous platform capable of real-time person detection and following using onboard AI inference.

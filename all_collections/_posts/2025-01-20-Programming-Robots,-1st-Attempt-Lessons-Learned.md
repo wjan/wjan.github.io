@@ -1,3 +1,5 @@
+excerpt: "My first step into robotics: building an ESP32Cam Wi-Fi RC car as a proof-of-concept platform, and what I learned about firmware limits, APIs, and tinkering."
+
 **Motivation**
 
 Recently I've been doing more DIY home automation projects and liked the idea of applying the passion for creating software into real world devices.

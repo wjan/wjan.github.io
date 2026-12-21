@@ -1,3 +1,5 @@
+excerpt: "The hardware and OS baseline I settled on for a reliable machine-learning workstation — fast storage, NVIDIA CUDA-capable GPU, and the right Ubuntu LTS combination."
+
 ## General requirements
 It's important to get your machine learning setup just right. Your system has to be fast and reliable and in many cases the crucial requirement is to have CUDA supported graphics card.
 

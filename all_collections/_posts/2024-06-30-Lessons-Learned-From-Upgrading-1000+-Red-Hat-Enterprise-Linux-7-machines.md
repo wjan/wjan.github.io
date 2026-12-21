@@ -1,3 +1,5 @@
+excerpt: "Lessons from automating in-place RHEL 7→8 upgrades across 1000+ machines with leapp — what Red Hat says can't be automated, and the 90% that actually can."
+
 **General notes**
 
 1. This blog post covers RHEL7 to RHEL8 in-place upgrade automation process, but lessons learned can be reused for RHEL8 to RHEL9 and future upgrade iterations. 
