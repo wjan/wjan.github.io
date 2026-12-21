@@ -8,6 +8,7 @@ console.log(categories)
 window.onload = function () {
   document.querySelectorAll(".category").forEach((category) => {
     category.addEventListener("click", function (e) {
+      e.stopPropagation(); // don't trigger the article card's navigation
       const posts = categories[e.target.innerText.replace(" ","_")];
       let html = ``
       posts.forEach(post=>{
