@@ -173,6 +173,7 @@ main {
   margin: 4rem 0 3rem 0;
 }
 .articles .article {
+  position: relative;
   padding: 1.5rem 1.75rem;
   background: var(--gray-3);
   border: 1px solid var(--line);
@@ -185,6 +186,23 @@ main {
   transform: translateY(-3px);
   border-color: var(--accent);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+/* open-article indicator that appears on hover */
+.articles .article::after {
+  content: "\2192"; /* → */
+  position: absolute;
+  right: 1.2rem;
+  top: 50%;
+  transform: translateY(-50%) translateX(-6px);
+  font-size: 1.3rem;
+  color: var(--accent);
+  opacity: 0;
+  transition: opacity 0.18s ease-in-out, transform 0.18s ease-in-out;
+  pointer-events: none;
+}
+.articles .article:hover::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
 }
 .articles .article .article-title,
 .articles .article .article-title a {
