@@ -212,9 +212,12 @@ main {
 .content img {
   max-width: 100%;
   margin: 1rem 0;
+  border-radius: 10px;
+  border: 1px solid var(--line);
 }
 .content img.emoji {
 	margin: 0 !important;
+  border: none;
 }
 
 /* pre , code */
